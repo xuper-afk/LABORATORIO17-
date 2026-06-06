@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1070090569494",
+    "project_id": "artesanias-andinas-ed06f",
+    "storage_bucket": "artesanias-andinas-ed06f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070090569494:android:2f6d29dc5b0ca214dc3237",
+        "android_client_info": {
+          "package_name": "com.example.artesanias_andinas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyRGf_aB5QPmgadUNyTV4RCT2PPS7YSyE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
